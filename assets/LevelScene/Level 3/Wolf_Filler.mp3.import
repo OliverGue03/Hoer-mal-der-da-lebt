@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bkxgdwbfd3nos"
+path="res://.godot/imported/Wolf_Filler.mp3-036cccb2e948883b8a2c6de7b7e58ec1.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 3/Wolf_Filler.mp3"
+dest_files=["res://.godot/imported/Wolf_Filler.mp3-036cccb2e948883b8a2c6de7b7e58ec1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

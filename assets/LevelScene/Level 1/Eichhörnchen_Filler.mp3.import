@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cl8ebwm4xmsg0"
+path="res://.godot/imported/Eichhörnchen_Filler.mp3-0da55ae015a4c6d4ecf3f637c0dd3220.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 1/Eichhörnchen_Filler.mp3"
+dest_files=["res://.godot/imported/Eichhörnchen_Filler.mp3-0da55ae015a4c6d4ecf3f637c0dd3220.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

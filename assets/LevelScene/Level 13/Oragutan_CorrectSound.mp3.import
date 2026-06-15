@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cupku4extnq5s"
+path="res://.godot/imported/Oragutan_CorrectSound.mp3-1b19fd10c2b57db1da560b6e3cec8d5d.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 13/Oragutan_CorrectSound.mp3"
+dest_files=["res://.godot/imported/Oragutan_CorrectSound.mp3-1b19fd10c2b57db1da560b6e3cec8d5d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

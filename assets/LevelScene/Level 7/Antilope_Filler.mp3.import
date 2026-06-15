@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://etj0vnaj55hn"
+path="res://.godot/imported/Antilope_Filler.mp3-1b0fd173a2ef921b388a6c8ced4d4c92.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 7/Antilope_Filler.mp3"
+dest_files=["res://.godot/imported/Antilope_Filler.mp3-1b0fd173a2ef921b388a6c8ced4d4c92.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

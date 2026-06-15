@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ckd74k053h1wb"
+path="res://.godot/imported/Steinadler_CorrectSound.mp3-8b78a23d05e816edbb562af7df4450c9.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 5/Steinadler_CorrectSound.mp3"
+dest_files=["res://.godot/imported/Steinadler_CorrectSound.mp3-8b78a23d05e816edbb562af7df4450c9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

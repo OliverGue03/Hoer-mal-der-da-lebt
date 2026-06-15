@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://2sp0c7s218y0"
+path="res://.godot/imported/Luchs_Filler.mp3-65322f983d6ff1cc5590a728c9c49b7a.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 6/Luchs_Filler.mp3"
+dest_files=["res://.godot/imported/Luchs_Filler.mp3-65322f983d6ff1cc5590a728c9c49b7a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

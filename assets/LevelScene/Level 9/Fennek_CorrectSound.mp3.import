@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://difttvobx28iy"
+path="res://.godot/imported/Fennek_CorrectSound.mp3-eae6094fbecb383febb1b44299b2c49d.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 9/Fennek_CorrectSound.mp3"
+dest_files=["res://.godot/imported/Fennek_CorrectSound.mp3-eae6094fbecb383febb1b44299b2c49d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

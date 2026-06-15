@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dgsaue6tke0fa"
+path="res://.godot/imported/Schwan_Filler.mp3-382b5029e4edb2f0512b27a2c33dea08.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 12/Schwan_Filler.mp3"
+dest_files=["res://.godot/imported/Schwan_Filler.mp3-382b5029e4edb2f0512b27a2c33dea08.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bkqduba0ppdc3"
+path="res://.godot/imported/Känguru_Filler.mp3-519611ba9765254efc2953fb13d08f32.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 8/Känguru_Filler.mp3"
+dest_files=["res://.godot/imported/Känguru_Filler.mp3-519611ba9765254efc2953fb13d08f32.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

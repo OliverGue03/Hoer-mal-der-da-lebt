@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bfoi2vy8sjwjm"
+path="res://.godot/imported/Biber_Filler.mp3-4c4ab542a071d67d94913bc46ffb00cd.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 10/Biber_Filler.mp3"
+dest_files=["res://.godot/imported/Biber_Filler.mp3-4c4ab542a071d67d94913bc46ffb00cd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

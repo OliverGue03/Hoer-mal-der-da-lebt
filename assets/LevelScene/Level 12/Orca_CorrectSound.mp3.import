@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://sgtmeeqt56v2"
+path="res://.godot/imported/Orca_CorrectSound.mp3-bce7436ac0c023d652ec9b4cbc20c004.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 12/Orca_CorrectSound.mp3"
+dest_files=["res://.godot/imported/Orca_CorrectSound.mp3-bce7436ac0c023d652ec9b4cbc20c004.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

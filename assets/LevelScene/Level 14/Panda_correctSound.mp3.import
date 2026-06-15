@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dablux5ofm2ta"
+path="res://.godot/imported/Panda_correctSound.mp3-d624997dbeff4717d7a278ea49853b4b.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 14/Panda_correctSound.mp3"
+dest_files=["res://.godot/imported/Panda_correctSound.mp3-d624997dbeff4717d7a278ea49853b4b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

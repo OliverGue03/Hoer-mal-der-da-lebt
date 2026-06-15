@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dasjbwfvwhqu0"
+path="res://.godot/imported/Gämse_Filler.mp3-98f888e6f0e48e6d855b962645a39580.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 5/Gämse_Filler.mp3"
+dest_files=["res://.godot/imported/Gämse_Filler.mp3-98f888e6f0e48e6d855b962645a39580.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

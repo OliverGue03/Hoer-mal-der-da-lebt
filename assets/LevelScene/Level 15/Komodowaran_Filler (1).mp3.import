@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bx6phqhkobl54"
+path="res://.godot/imported/Komodowaran_Filler (1).mp3-31bcaa9ccdd52d151976108792cc83c9.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 15/Komodowaran_Filler (1).mp3"
+dest_files=["res://.godot/imported/Komodowaran_Filler (1).mp3-31bcaa9ccdd52d151976108792cc83c9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

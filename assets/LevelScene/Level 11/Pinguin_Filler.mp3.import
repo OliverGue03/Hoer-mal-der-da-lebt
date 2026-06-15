@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bajuj46m0xccy"
+path="res://.godot/imported/Pinguin_Filler.mp3-36975dd5aeab4f9db7f4f86bc7905753.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 11/Pinguin_Filler.mp3"
+dest_files=["res://.godot/imported/Pinguin_Filler.mp3-36975dd5aeab4f9db7f4f86bc7905753.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

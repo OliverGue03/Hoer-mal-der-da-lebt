@@ -1,0 +1,134 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1753189855
+export_presets.cfg::TextFile/TextFile::-1::1751609186::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D/CompressedTexture2D::1421411854435888193::1751609186::1753189506::1::::<><><>0<>0<>2c63849a5e10fc380d0f756c5d409d2c<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://assets/::1751609186
+::res://assets/CleaningScene/::1753189522
+Background1.png::CompressedTexture2D/CompressedTexture2D::7537540530245980326::1751609184::1753189515::1::::<><><>0<>0<>6276eb98092c6f908bd6a46038645588<>res://.godot/imported/Background1.png-6751293d24f8ae19c9bd07485eb7f4e3.ctex::
+Background2.png::CompressedTexture2D/CompressedTexture2D::471297298002744928::1751609184::1753189514::1::::<><><>0<>0<>9fde582395af995db735f93ed82de13f<>res://.godot/imported/Background2.png-408e6e8b37c48570feb4c4c6bfbfb72a.ctex::
+Background3.png::CompressedTexture2D/CompressedTexture2D::519917589381827147::1751609184::1753189513::1::::<><><>0<>0<>d03b48a86a02ff0e31c6e01632220c8a<>res://.godot/imported/Background3.png-ef9a1e4f51814808c195eeae3d6864c6.ctex::
+Background4.png::CompressedTexture2D/CompressedTexture2D::5378118497199191829::1751609184::1753189516::1::::<><><>0<>0<>81646fd29bc0ff64a7c65cd86897d521<>res://.godot/imported/Background4.png-f99060dff7f5b9fa1b0a8ab4aac8a154.ctex::
+Background5.png::CompressedTexture2D/CompressedTexture2D::3009042370261663009::1751609184::1753189522::1::::<><><>0<>0<>1f260c38efaf3ae52317e0b7ee4bcf30<>res://.godot/imported/Background5.png-053bf75266e9b74b64b6eb9eeee2a1b4.ctex::
+BiomuellApfel.png::CompressedTexture2D/CompressedTexture2D::5437109214265590974::1751609184::1753189513::1::::<><><>0<>0<>09e3536256bde37ef4677dcd91b03144<>res://.godot/imported/BiomuellApfel.png-41a59e26398e705603e689fa7be356f0.ctex::
+BiotonneOffen.png::CompressedTexture2D/CompressedTexture2D::3097241531368649536::1751609184::1753189514::1::::<><><>0<>0<>67d81a6260f1a40c59a982b5c5c9a35a<>res://.godot/imported/BiotonneOffen.png-0fa8584d65c583e3d5ac72fda9f4da02.ctex::
+BiotonneZu.png::CompressedTexture2D/CompressedTexture2D::4213603696057347966::1751609184::1753189514::1::::<><><>0<>0<>769ddfba01d9c7e0d50d1ac7b9e8474d<>res://.godot/imported/BiotonneZu.png-c2ba69a0919aa703c873845ff67c5559.ctex::
+Papiermuell.png::CompressedTexture2D/CompressedTexture2D::3753168523934544409::1751609184::1753189514::1::::<><><>0<>0<>1d224dcae8fe6411568d2700a0603194<>res://.godot/imported/Papiermuell.png-cb186f2c7fb854764f4718f781898f40.ctex::
+PapiertonneOffen.png::CompressedTexture2D/CompressedTexture2D::7503865375017908995::1751609184::1753189514::1::::<><><>0<>0<>013b163545c20b3768794ee0508e9438<>res://.godot/imported/PapiertonneOffen.png-b7ef15018db3befee6cfbe72306dbcf9.ctex::
+PapiertonneZu.png::CompressedTexture2D/CompressedTexture2D::2677407765692343959::1751609184::1753189514::1::::<><><>0<>0<>bd1a293ab58eeb867a7e0bd05f2543b8<>res://.godot/imported/PapiertonneZu.png-89402967dea97f70716e5dbac16fa149.ctex::
+Plastikmuellsack.png::CompressedTexture2D/CompressedTexture2D::4947477113527380708::1751609184::1753189514::1::::<><><>0<>0<>aa5274d089d285fc38e04b55d4b6ec20<>res://.godot/imported/Plastikmuellsack.png-c474a1af28cde69072492727e2e462aa.ctex::
+PlastiktonneOffen.png::CompressedTexture2D/CompressedTexture2D::7597251847963951965::1751609184::1753189515::1::::<><><>0<>0<>987faadf426c2df850f024d3eb3193f1<>res://.godot/imported/PlastiktonneOffen.png-59f873ba9ea68cd6bfaa6f8da4ff0605.ctex::
+PlastiktonneZu.png::CompressedTexture2D/CompressedTexture2D::3991786049027554362::1751609184::1753189515::1::::<><><>0<>0<>a1ac965756932f03eaf0b40565550cb6<>res://.godot/imported/PlastiktonneZu.png-6709bb9dd5d2a32d73c4f2e70389cfe4.ctex::
+::res://assets/LevelScene/::1753189512
+Background1.png::CompressedTexture2D/CompressedTexture2D::6414510503726550222::1751609185::1753189509::1::::<><><>0<>0<>ff85a6ad0b70b63917cf7410dfad5ec5<>res://.godot/imported/Background1.png-0032216da86666b7e0d43c2997d2c2be.ctex::
+Background2.png::CompressedTexture2D/CompressedTexture2D::5086560198834783252::1751609185::1753189506::1::::<><><>0<>0<>6497b246523b8f1aea6804a3b777686d<>res://.godot/imported/Background2.png-be0c0d94de217bac9274fb4c602bd493.ctex::
+Background3.png::CompressedTexture2D/CompressedTexture2D::5633833974491203295::1751609185::1753189512::1::::<><><>0<>0<>5e8e9e634466657ad6ad6fdb3f0b3c7b<>res://.godot/imported/Background3.png-766e688d56fce0c01805d0c6eca13d5e.ctex::
+Background4.png::CompressedTexture2D/CompressedTexture2D::4378807623101786329::1751609185::1753189507::1::::<><><>0<>0<>f4340e9a0d606f276fab01e2c476a60c<>res://.godot/imported/Background4.png-b0546496d75542529ad1e7980c842913.ctex::
+Background5.png::CompressedTexture2D/CompressedTexture2D::5780901627312847770::1751609185::1753189512::1::::<><><>0<>0<>42b2892bb8e177910124e1bbaf9cfd30<>res://.godot/imported/Background5.png-a8dd27750bc15a7c5f57ed7e9bd31ee3.ctex::
+ConfirmButton.png::CompressedTexture2D/CompressedTexture2D::6041796010078749337::1751609185::1753189506::1::::<><><>0<>0<>5ed1ee849fd2e7e9ad7328e235a47885<>res://.godot/imported/ConfirmButton.png-7cefe0893b86101b539a5a69fd5c73c8.ctex::
+VolumeIcon.png::CompressedTexture2D/CompressedTexture2D::4062335738532703709::1751609186::1753189506::1::::<><><>0<>0<>a69e0a030ac019193fe8ba0b560822ef<>res://.godot/imported/VolumeIcon.png-cce4f1d9ea4d6d7fa2ea869530f8b932.ctex::
+::res://assets/LevelScene/Level 1/::1753189521
+Correct_Sound_toDachs_Gilbert.mp3::AudioStreamMP3/AudioStreamMP3::3308070791427029338::1751609185::1753189506::1::::<><><>0<>0<>e38c7644cac823a9f2e8328d9b16e5f4<>res://.godot/imported/Correct_Sound_toDachs_Gilbert.mp3-d64d58f60dbceffe3153170df5a4ce06.mp3str::
+Dachs_Gilbert.png::CompressedTexture2D/CompressedTexture2D::543935138971775762::1751609185::1753189521::1::::<><><>0<>0<>5d28c43fb2f6504c8f522beb3f528f8c<>res://.godot/imported/Dachs_Gilbert.png-5b78388a6e59d6597e92c4e2dc3295ec.ctex::
+Eichhörnchen_Filler.mp3::AudioStreamMP3/AudioStreamMP3::5613288942453713565::1751609185::1753189506::1::::<><><>0<>0<>1f8884c4fe2a97c9416621e2ef184214<>res://.godot/imported/Eichhörnchen_Filler.mp3-0da55ae015a4c6d4ecf3f637c0dd3220.mp3str::
+Eule_Filler.mp3::AudioStreamMP3/AudioStreamMP3::28565068716656242::1751609185::1753189506::1::::<><><>0<>0<>7169c7ffd082c1dff5bd6aed0049710b<>res://.godot/imported/Eule_Filler.mp3-026a9afb19b5ef8d994ea985bba8b78d.mp3str::
+::res://assets/LevelScene/Level 2/::1753189522
+CorrectSoundTo_Elch_Bill.mp3::AudioStreamMP3/AudioStreamMP3::5278814366058386488::1751609185::1753189506::1::::<><><>0<>0<>de950095761c8fd1b0cc06b91e2f2641<>res://.godot/imported/CorrectSoundTo_Elch_Bill.mp3-e57120776733d1b39a281224acc2b879.mp3str::
+Elch_Bill.png::CompressedTexture2D/CompressedTexture2D::4650281177364668715::1751609185::1753189522::1::::<><><>0<>0<>76fb4f9d818e0134f391890460fcbcc3<>res://.godot/imported/Elch_Bill.png-120fe77910f8acbb73e42a534773acd9.ctex::
+Igel_Filler.mp3::AudioStreamMP3/AudioStreamMP3::6189764677986216093::1751609185::1753189506::1::::<><><>0<>0<>a85ffb062e57be0fcc1f7a98b7937920<>res://.godot/imported/Igel_Filler.mp3-5b3cc829d721515de7ff89559d9441ef.mp3str::
+Rotkehlchen_Filler.mp3::AudioStreamMP3/AudioStreamMP3::8113622978828213785::1751609185::1753189506::1::::<><><>0<>0<>5d75bccb08ce17377e815228aa44a73c<>res://.godot/imported/Rotkehlchen_Filler.mp3-186ffa2ceac897e66e66c4174dd8a475.mp3str::
+::res://assets/LevelScene/Level 3/::1753189522
+CorrectSoundto_kuckkuck_Rudi.mp3::AudioStreamMP3/AudioStreamMP3::470681302564260366::1751609185::1753189506::1::::<><><>0<>0<>98c08cdf7de3b69c26b7190b445236ee<>res://.godot/imported/CorrectSoundto_kuckkuck_Rudi.mp3-775bf9441ea3396d1e8f09c3fe9cb29f.mp3str::
+Kuckuck_Rudi.png::CompressedTexture2D/CompressedTexture2D::8520863520759424109::1751609185::1753189522::1::::<><><>0<>0<>ad830075e9846a74d6692baf94f3248a<>res://.godot/imported/Kuckuck_Rudi.png-1a15a217340e93bd5077d03f0e199c56.ctex::
+Wildschwein_Filler.mp3::AudioStreamMP3/AudioStreamMP3::233372540254414286::1751609185::1753189506::1::::<><><>0<>0<>5059ff9428a39a6ff896279581ff1050<>res://.godot/imported/Wildschwein_Filler.mp3-c015e34f79781b2a209669fb6fa52c6b.mp3str::
+Wolf_Filler.mp3::AudioStreamMP3/AudioStreamMP3::3136160625045922962::1751609185::1753189506::1::::<><><>0<>0<>361b7a85d7936615d63d3780415d310d<>res://.godot/imported/Wolf_Filler.mp3-036cccb2e948883b8a2c6de7b7e58ec1.mp3str::
+::res://assets/LevelScene/Level 4/::1753189523
+Braunbär_Filler (1).mp3::AudioStreamMP3/AudioStreamMP3::1795653906190637481::1751609185::1753189506::1::::<><><>0<>0<>e8f4e3d271c06ee8682ee2753e510aea<>res://.godot/imported/Braunbär_Filler (1).mp3-08a4aa172689a2c17f10ac3edc812f70.mp3str::
+Falke_Filler.mp3::AudioStreamMP3/AudioStreamMP3::7358643300804476467::1751609185::1753189506::1::::<><><>0<>0<>3e92f4fbda9cb33c206582f5160582b6<>res://.godot/imported/Falke_Filler.mp3-fc81edd7154117f68ed2648738976536.mp3str::
+Murmeltier_CorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::1266946022358389085::1751609185::1753189506::1::::<><><>0<>0<>ed09bad77f27e5890162b112c9ce22db<>res://.godot/imported/Murmeltier_CorrectSound.mp3-2217d5828bfde9686ee5fd1eca8140f2.mp3str::
+Murmeltier_Harald.png::CompressedTexture2D/CompressedTexture2D::3012190955876678996::1751609185::1753189523::1::::<><><>0<>0<>06d2e5a6300cd228b0a0c3e932c3999f<>res://.godot/imported/Murmeltier_Harald.png-e7afad99f8b91f712e83231feb524ffc.ctex::
+::res://assets/LevelScene/Level 5/::1753189522
+Gämse_Filler.mp3::AudioStreamMP3/AudioStreamMP3::7196970253602745081::1751609185::1753189505::1::::<><><>0<>0<>ccfeb5d3bd750003b0a5d4bc5d422b01<>res://.godot/imported/Gämse_Filler.mp3-98f888e6f0e48e6d855b962645a39580.mp3str::
+Kleiber_Filler.mp3::AudioStreamMP3/AudioStreamMP3::4140157031218548765::1751609185::1753189505::1::::<><><>0<>0<>cb88241534a5179a9cc335dd006e6e0d<>res://.godot/imported/Kleiber_Filler.mp3-6c943ddea1e13cc0959f050613e66008.mp3str::
+Steinadler_CorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::5482918234074872013::1751609185::1753189505::1::::<><><>0<>0<>369796676dbeb84f115e92f924dade0a<>res://.godot/imported/Steinadler_CorrectSound.mp3-8b78a23d05e816edbb562af7df4450c9.mp3str::
+Steinadler_Herbert.png::CompressedTexture2D/CompressedTexture2D::3887455421095161846::1751609185::1753189522::1::::<><><>0<>0<>e226800d13da76357e16052368ac14b8<>res://.godot/imported/Steinadler_Herbert.png-ea8a01ffe0c4f19d908fa1c1c1217598.ctex::
+::res://assets/LevelScene/Level 6/::1753189522
+Luchs_Filler.mp3::AudioStreamMP3/AudioStreamMP3::1933213132874490893::1751609185::1753189505::1::::<><><>0<>0<>c4a8c6632bffcb6f338b6a2d3fdfcf10<>res://.godot/imported/Luchs_Filler.mp3-65322f983d6ff1cc5590a728c9c49b7a.mp3str::
+Rotes Eichhörnchen_Filler.mp3::AudioStreamMP3/AudioStreamMP3::62460994760004830::1751609185::1753189505::1::::<><><>0<>0<>a1c04e6189749c76d9c123652a3fb0ad<>res://.godot/imported/Rotes Eichhörnchen_Filler.mp3-14bbbc5affbacb719eca69a27bf10cfd.mp3str::
+Steinbock_Berta.png::CompressedTexture2D/CompressedTexture2D::3050247586279695528::1751609185::1753189522::1::::<><><>0<>0<>48d2fbb2cdc8d63e9e61824d1f3dc685<>res://.godot/imported/Steinbock_Berta.png-ec7a179507e21d8129bc5b80dfa5a182.ctex::
+Steinbock_CorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::500652997941668449::1751609185::1753189505::1::::<><><>0<>0<>fa2f48d7d75bb4f5d110c93f211a23b6<>res://.godot/imported/Steinbock_CorrectSound.mp3-902730f52b31619cf1542f2bd7ba495f.mp3str::
+::res://assets/LevelScene/Level 7/::1753189515
+Antilope_Filler.mp3::AudioStreamMP3/AudioStreamMP3::320570772747837363::1751609185::1753189505::1::::<><><>0<>0<>8c35a7446f26ca04c4c05140038b1fe7<>res://.godot/imported/Antilope_Filler.mp3-1b0fd173a2ef921b388a6c8ced4d4c92.mp3str::
+Erdmännchen.png::CompressedTexture2D/CompressedTexture2D::7653196880556554660::1751609185::1753189515::1::::<><><>0<>0<>7992f32af515de75ef3bb93b4d9b3a14<>res://.godot/imported/Erdmännchen.png-16b0c3733f8b4f774086ce93f103205b.ctex::
+ErdmännchenCorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::1057081918247489835::1751609185::1753189505::1::::<><><>0<>0<>d84f460e696fc4422a7efc713562ea22<>res://.godot/imported/ErdmännchenCorrectSound.mp3-d9bf3586ac1ec34afd4c9e440d76abe4.mp3str::
+Frosch_Filler.mp3::AudioStreamMP3/AudioStreamMP3::780848394008622981::1751609185::1753189505::1::::<><><>0<>0<>344503bbc329b542593e5e706497e008<>res://.godot/imported/Frosch_Filler.mp3-62cb74d9fcc2e3b2a5d3870a496164cc.mp3str::
+::res://assets/LevelScene/Level 8/::1753189523
+Kamel_CorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::2523224114501065922::1751609185::1753189505::1::::<><><>0<>0<>02f65c66e1ef12f9208ad63f5ec299bf<>res://.godot/imported/Kamel_CorrectSound.mp3-ed32480f1d8c279a0347e5d3d43aed16.mp3str::
+Kamel_Trixi.png::CompressedTexture2D/CompressedTexture2D::9157115501937511667::1751609186::1753189523::1::::<><><>0<>0<>56b44f274bbd300f0d3d403c6d4fc801<>res://.godot/imported/Kamel_Trixi.png-7b9b5fa94abf7d44479e7ae76075347d.ctex::
+Klapperschlange_Filler.mp3::AudioStreamMP3/AudioStreamMP3::377462106761014712::1751609186::1753189505::1::::<><><>0<>0<>60e161c96da194715dedcc290bf33845<>res://.godot/imported/Klapperschlange_Filler.mp3-c6ede5472311d6c77fb27d119f1c10b5.mp3str::
+Känguru_Filler.mp3::AudioStreamMP3/AudioStreamMP3::3121557084674652532::1751609186::1753189505::1::::<><><>0<>0<>50cd9a3a64eb1761cc2ece0227463b51<>res://.godot/imported/Känguru_Filler.mp3-519611ba9765254efc2953fb13d08f32.mp3str::
+::res://assets/LevelScene/Level 9/::1753189523
+Fennek_CorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::7732283366595502612::1751609186::1753189505::1::::<><><>0<>0<>f9384da1c76ff9bed16e8328a94f13ca<>res://.godot/imported/Fennek_CorrectSound.mp3-eae6094fbecb383febb1b44299b2c49d.mp3str::
+Fennik_Marcello.png::CompressedTexture2D/CompressedTexture2D::3153509157510001576::1751609186::1753189523::1::::<><><>0<>0<>0d6e8b9ad8e694f29f43521389d84b7e<>res://.godot/imported/Fennik_Marcello.png-abe5793d38014b5e0e73be1906b140e9.ctex::
+Leguan_Filler.mp3::AudioStreamMP3/AudioStreamMP3::5531641161811495913::1751609186::1753189505::1::::<><><>0<>0<>e3765da565c0497d383f5bebea3f797e<>res://.godot/imported/Leguan_Filler.mp3-d91f9de867411c920bd79642c366b14a.mp3str::
+Leopard_Filler.mp3::AudioStreamMP3/AudioStreamMP3::3410133633827070668::1751609186::1753189505::1::::<><><>0<>0<>cf7a6a0c6b90b2ff2f3b23a58bdd8315<>res://.godot/imported/Leopard_Filler.mp3-46ef075afb48f9317b265976ec4027b3.mp3str::
+::res://assets/LevelScene/Level 10/::1753189528
+Biber_Filler.mp3::AudioStreamMP3/AudioStreamMP3::2766801284407125278::1751609185::1753189505::1::::<><><>0<>0<>d1f9dbe9547e857a950eca47877983f1<>res://.godot/imported/Biber_Filler.mp3-4c4ab542a071d67d94913bc46ffb00cd.mp3str::
+Blauwal_CorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::577144457172771252::1751609185::1753189505::1::::<><><>0<>0<>dbd338fc0df624831ab695e2834105d9<>res://.godot/imported/Blauwal_CorrectSound.mp3-7dc7da313fe48106c17d9b72c37e69d7.mp3str::
+Blauwal_Eddi.png::CompressedTexture2D/CompressedTexture2D::781787750284198870::1751609185::1753189528::1::::<><><>0<>0<>0560229e0a9455930c6bf82a22588f1a<>res://.godot/imported/Blauwal_Eddi.png-ea20ded96411d1a33f796c1d3ccecebc.ctex::
+Krokodil_Filler.mp3::AudioStreamMP3/AudioStreamMP3::7968737555880278634::1751609185::1753189505::1::::<><><>0<>0<>4e635fe955bd31e72e71c2e4fd4ddea8<>res://.godot/imported/Krokodil_Filler.mp3-e88dba718aab3c26917ab72059e44027.mp3str::
+::res://assets/LevelScene/Level 11/::1753189528
+Delfin_CorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::4818205822774531733::1751609185::1753189505::1::::<><><>0<>0<>253999bed77d65b9050c71522b70571f<>res://.godot/imported/Delfin_CorrectSound.mp3-7de7f4e6f0a60460024a970145062c45.mp3str::
+Delfin_Lora.png::CompressedTexture2D/CompressedTexture2D::4512279902934225995::1751609185::1753189528::1::::<><><>0<>0<>a83dc187f74821c9f531108a6272157a<>res://.godot/imported/Delfin_Lora.png-96b5747a1a26cee24061f0e4158607d0.ctex::
+Kröte_Filler.mp3::AudioStreamMP3/AudioStreamMP3::1230749192635719715::1751609185::1753189505::1::::<><><>0<>0<>e36462b95be85f3271259017b9548673<>res://.godot/imported/Kröte_Filler.mp3-729ec90c8a6d11009b95eb05a8900796.mp3str::
+Pinguin_Filler.mp3::AudioStreamMP3/AudioStreamMP3::2406232067125743340::1751609185::1753189505::1::::<><><>0<>0<>e18d1af55b0117eef8380c0f2ed5b1d8<>res://.godot/imported/Pinguin_Filler.mp3-36975dd5aeab4f9db7f4f86bc7905753.mp3str::
+::res://assets/LevelScene/Level 12/::1753189528
+Orca_CorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::1276960721424554241::1751609185::1753189505::1::::<><><>0<>0<>593c4c5c7630a6e55b9d5ded70bed1c8<>res://.godot/imported/Orca_CorrectSound.mp3-bce7436ac0c023d652ec9b4cbc20c004.mp3str::
+Orca_Robert.png::CompressedTexture2D/CompressedTexture2D::8881038781520963367::1751609185::1753189528::1::::<><><>0<>0<>dd2f01a9d03d216c8bd5825fdbdb9479<>res://.godot/imported/Orca_Robert.png-672b89e6bb9ce4e92999ef9b14a30eab.ctex::
+Schildkröte_Filler.mp3::AudioStreamMP3/AudioStreamMP3::5811878824639379380::1751609185::1753189505::1::::<><><>0<>0<>0b7c250ef8beef6bb57169e4c6dd77f5<>res://.godot/imported/Schildkröte_Filler.mp3-db75759f7f0082c35989fb9cdcf2c947.mp3str::
+Schwan_Filler.mp3::AudioStreamMP3/AudioStreamMP3::7617589887217831534::1751609185::1753189506::1::::<><><>0<>0<>ddb8a6bfe7c78e0f00097d4757e7ba07<>res://.godot/imported/Schwan_Filler.mp3-382b5029e4edb2f0512b27a2c33dea08.mp3str::
+::res://assets/LevelScene/Level 13/::1753189513
+Ara_Filler.mp3::AudioStreamMP3/AudioStreamMP3::5368666254771812983::1751609185::1753189505::1::::<><><>0<>0<>d67c6a4a3744b8a415171baa1eeee196<>res://.godot/imported/Ara_Filler.mp3-b1b5f78a3c7f0748b044a97c76210edc.mp3str::
+Capybara_Filler.mp3::AudioStreamMP3/AudioStreamMP3::8434970517761564046::1751609185::1753189505::1::::<><><>0<>0<>f2d2c3639582a62a697111f915dff94d<>res://.godot/imported/Capybara_Filler.mp3-3ce74fea6d822c871ebabfd184172fbc.mp3str::
+Oragutan_CorrectSound.mp3::AudioStreamMP3/AudioStreamMP3::6208228322690816454::1751609185::1753189505::1::::<><><>0<>0<>10b482152af784e307fd7b0e71977488<>res://.godot/imported/Oragutan_CorrectSound.mp3-1b19fd10c2b57db1da560b6e3cec8d5d.mp3str::
+Orangutan_Patrick.png::CompressedTexture2D/CompressedTexture2D::8354523398344198360::1751609185::1753189513::1::::<><><>0<>0<>0e40d544f0f18bcfd7283f4298bb6f4e<>res://.godot/imported/Orangutan_Patrick.png-a4b2cb053605325d2fad3c976ddcedde.ctex::
+::res://assets/LevelScene/Level 14/::1753189514
+Elefant_Filler.mp3::AudioStreamMP3/AudioStreamMP3::360392839045429510::1751609185::1753189505::1::::<><><>0<>0<>dbbd823509f492fe382fa6e6dc6a16f8<>res://.godot/imported/Elefant_Filler.mp3-13bceb84b2fd2ad46d9ffc3f97464a94.mp3str::
+Faultier_Filler.mp3::AudioStreamMP3/AudioStreamMP3::131831511671140596::1751609185::1753189505::1::::<><><>0<>0<>2e7a603a20ec762da55d5b32704fbfb3<>res://.godot/imported/Faultier_Filler.mp3-0e7ed19895e1b508b2371d51817c18fd.mp3str::
+Panda_correctSound.mp3::AudioStreamMP3/AudioStreamMP3::7162031286656358882::1751609185::1753189505::1::::<><><>0<>0<>cb0a4c54d26306c3262053d7e73a46a1<>res://.godot/imported/Panda_correctSound.mp3-d624997dbeff4717d7a278ea49853b4b.mp3str::
+Panda_Ulrike.png::CompressedTexture2D/CompressedTexture2D::8899245598110639840::1751609185::1753189514::1::::<><><>0<>0<>a84c407fce58a4a092805b92210d7322<>res://.godot/imported/Panda_Ulrike.png-eb69ffcfa3af668dac02a6434d442500.ctex::
+::res://assets/LevelScene/Level 15/::1753189514
+Komodowaran_Filler (1).mp3::AudioStreamMP3/AudioStreamMP3::4065683904852879405::1751609185::1753189506::1::::<><><>0<>0<>be7647edaa49b597dc12f1bc47f04f8e<>res://.godot/imported/Komodowaran_Filler (1).mp3-31bcaa9ccdd52d151976108792cc83c9.mp3str::
+Nashorn_Filler.mp3::AudioStreamMP3/AudioStreamMP3::2388424713416757061::1751609185::1753189506::1::::<><><>0<>0<>e91c81635edc6ea5088caddf3054a54a<>res://.godot/imported/Nashorn_Filler.mp3-086c9f68c7a95d27e5ea10578e3d8cfa.mp3str::
+Tucan_Correct_Sound.mp3::AudioStreamMP3/AudioStreamMP3::2510551830876686541::1751609185::1753189506::1::::<><><>0<>0<>11af6f2a7f74a2cef4ea98e1616277af<>res://.godot/imported/Tucan_Correct_Sound.mp3-50e766682326f223692e06200598c048.mp3str::
+Tucan_Sebastian.png::CompressedTexture2D/CompressedTexture2D::4694506320779202673::1751609185::1753189514::1::::<><><>0<>0<>aaa2a73d936cea60d5b9c187bd777bf2<>res://.godot/imported/Tucan_Sebastian.png-539d34fe3220c6b9baab96b3c6900a99.ctex::
+::res://assets/MainWorldScene/::1753189508
+Cloud.png::CompressedTexture2D/CompressedTexture2D::3780278650240296872::1751609186::1753189507::1::::<><><>0<>0<>4e213c0291a702d2ae360343c7d88fb8<>res://.godot/imported/Cloud.png-1f78d6350547e117addb5272a98109a9.ctex::
+Lock.png::CompressedTexture2D/CompressedTexture2D::1474147266854099181::1751609186::1753189506::1::::<><><>0<>0<>f7a23e5039a2cc8dac69ff55de88b69b<>res://.godot/imported/Lock.png-b1d1c343917ff9f396292fde67a7fc3e.ctex::
+Paw.png::CompressedTexture2D/CompressedTexture2D::2036124506350404755::1751609186::1753189506::1::::<><><>0<>0<>e21cf96c0d52a93a341748792b664eae<>res://.godot/imported/Paw.png-a1bb8495f501901e6af870cc275e758a.ctex::
+PlayButton.png::CompressedTexture2D/CompressedTexture2D::2524299725910081564::1751609186::1753189506::1::::<><><>0<>0<>2968ba218290dde786334c9e050298e3<>res://.godot/imported/PlayButton.png-c0f154773e4ce2a4a48e5389cadce0e4.ctex::
+StartScreen.jpeg::CompressedTexture2D/CompressedTexture2D::8311577415195114591::1751609186::1753189507::1::::<><><>0<>0<>d97d3ecb6966244aea4eef9a0f5a3a67<>res://.godot/imported/StartScreen.jpeg-aec959615c3990ac10234ad313c29d99.ctex::
+World.png::CompressedTexture2D/CompressedTexture2D::745668063429312977::1751609186::1753189508::1::::<><><>0<>0<>28cc6d7863f851bbfca7e91ccbc8bfec<>res://.godot/imported/World.png-7b83b66855db8da1b6c16d06dbec9da0.ctex::
+::res://components/::1751609186
+Platform.tscn::PackedScene/PackedScene::7944533792082748243::1751609186::0::1::::<><><>0<>0<><>::uid://dtmm66ay44s2w::::res://scripts/platform.gd
+::res://scenes/::1751609186
+CleaningScene.tscn::PackedScene/PackedScene::5635998706476895851::1751609186::0::1::::<><><>0<>0<><>::uid://ddlalsy04jjq6::::res://scripts/cleaning_scene.gd<>uid://dfnigreivlymg::::res://assets/CleaningScene/Background1.png<>uid://bw4wer1h0fexe::::res://assets/CleaningScene/PlastiktonneZu.png<>uid://b1bdo4qa0yaug::::res://assets/CleaningScene/BiotonneZu.png<>uid://bee7rra26vdat::::res://assets/CleaningScene/PapiertonneZu.png<>uid://dlgnktlo7jc88::::res://components/Platform.tscn<>uid://ccquhwmhnsis7::::res://assets/CleaningScene/Plastikmuellsack.png<>uid://c0lb4lrxbt7a4::::res://scripts/object.gd
+cloud_1.gd::GDScript/GDScript::6291424150970792046::1751609186::0::1::::<>TextureRect<><>0<>0<><>::
+cloud_2.gd::GDScript/GDScript::6658957300211699359::1751609186::0::1::::<>TextureRect<><>0<>0<><>::
+cloud_3.gd::GDScript/GDScript::1967628479678354004::1751609186::0::1::::<>TextureRect<><>0<>0<><>::
+cloud_4.gd::GDScript/GDScript::8773448929588669364::1751609186::0::1::::<>TextureRect<><>0<>0<><>::
+cloud_5.gd::GDScript/GDScript::765799161954004820::1751609186::0::1::::<>TextureRect<><>0<>0<><>::
+LevelScene.tscn::PackedScene/PackedScene::4102919427671878978::1751609186::0::1::::<><><>0<>0<><>::uid://cwc1rqu2gguu4::::res://scripts/level_scene.gd<>uid://cxniby0u3d2va::::res://assets/LevelScene/Background1.png<>uid://h0qsdkkfjqle::::res://assets/LevelScene/Level 1/Dachs_Gilbert.png<>uid://bx43ct781i2dl::::res://assets/LevelScene/VolumeIcon.png<>uid://c4trs40n51fyl::::res://scripts/sound_button.gd<>uid://cscxq6go1fq7r::::res://assets/LevelScene/ConfirmButton.png<>uid://p33k171bwruc::::res://scripts/confirm_button.gd
+MainWorldScene.tscn::PackedScene/PackedScene::3966574627028548840::1751609186::0::1::::<><><>0<>0<><>::uid://fkt8lxea6ut2::::res://scripts/main_world_scene.gd<>uid://kvhbq61t54nd::::res://assets/MainWorldScene/World.png<>uid://bt4gvwpflpilk::::res://assets/MainWorldScene/Cloud.png<>uid://bb71326isvoki::::res://assets/MainWorldScene/PlayButton.png<>uid://vac8wti63xs4::::res://assets/MainWorldScene/Lock.png<>uid://cjpjxq3hnq3r4::::res://scripts/level_button.gd<>uid://cvvu3pc4gmi4u::::res://scenes/cloud_1.gd<>uid://c14wb3ip5hqg2::::res://scenes/cloud_2.gd<>uid://3bes27fe8qi3::::res://scenes/cloud_3.gd<>uid://dw86ol5ne7d7i::::res://scenes/cloud_4.gd<>uid://k57un7xrgbi7::::res://scenes/cloud_5.gd
+StartScene.tscn::PackedScene/PackedScene::9016463845705126020::1751609186::0::1::::<><><>0<>0<><>::uid://4bua4awar8sl::::res://scripts/start_scene.gd<>uid://dqogp3lsptb32::::res://assets/MainWorldScene/StartScreen.jpeg<>uid://c16gw0c7kl6rt::::res://scripts/play_button.gd
+::res://scripts/::1751609186
+cleaning_scene.gd::GDScript/GDScript::7392557364691624347::1751609186::0::1::::<>Node2D<><>0<>0<><>::
+confirm_button.gd::GDScript/GDScript::1112354581645056878::1751609186::0::1::::<>TextureButton<><>0<>0<><>::
+global.gd::GDScript/GDScript::89394934172258131::1751609186::0::1::::<>Node<><>0<>0<><>::
+level_button.gd::GDScript/GDScript::5436095036598309119::1751609186::0::1::::<>TextureButton<><>0<>0<><>::
+level_scene.gd::GDScript/GDScript::6322734555744070149::1751609186::0::1::::<>Node2D<><>0<>0<><>::
+main_world_scene.gd::GDScript/GDScript::372801163262521129::1751609186::0::1::::<>Node2D<><>0<>0<><>::
+object.gd::GDScript/GDScript::6550383723713339237::1751609186::0::1::::<>Sprite2D<><>0<>0<><>::
+platform.gd::GDScript/GDScript::8518408206129105068::1751609186::0::1::::<>StaticBody2D<><>0<>0<><>::
+play_button.gd::GDScript/GDScript::6662151919414531785::1751609186::0::1::::<>TextureButton<><>0<>0<><>::
+sound_button.gd::GDScript/GDScript::6848606905812638687::1751609186::0::1::::<>TextureButton<><>0<>0<><>::
+start_scene.gd::GDScript/GDScript::2038756707289768635::1751609186::0::1::::<>Node2D<><>0<>0<><>::

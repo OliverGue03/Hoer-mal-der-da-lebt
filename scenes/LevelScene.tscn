@@ -1,0 +1,97 @@
+[gd_scene load_steps=8 format=3 uid="uid://bypqqo7wgddhq"]
+
+[ext_resource type="Script" uid="uid://cwc1rqu2gguu4" path="res://scripts/level_scene.gd" id="1_bevc7"]
+[ext_resource type="Texture2D" uid="uid://cxniby0u3d2va" path="res://assets/LevelScene/Background1.png" id="1_in5yg"]
+[ext_resource type="Texture2D" uid="uid://h0qsdkkfjqle" path="res://assets/LevelScene/Level 1/Dachs_Gilbert.png" id="2_lpkg1"]
+[ext_resource type="Texture2D" uid="uid://bx43ct781i2dl" path="res://assets/LevelScene/VolumeIcon.png" id="3_n4611"]
+[ext_resource type="Script" uid="uid://c4trs40n51fyl" path="res://scripts/sound_button.gd" id="4_vle45"]
+[ext_resource type="Texture2D" uid="uid://cscxq6go1fq7r" path="res://assets/LevelScene/ConfirmButton.png" id="6_1sa1m"]
+[ext_resource type="Script" uid="uid://p33k171bwruc" path="res://scripts/confirm_button.gd" id="6_bevc7"]
+
+[node name="root" type="Node2D" node_paths=PackedStringArray("soundBtns")]
+script = ExtResource("1_bevc7")
+soundBtns = [NodePath("SoundButton1"), NodePath("SoundButton2"), NodePath("SoundButton3")]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 700.0
+offset_bottom = 840.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("1_in5yg")
+expand_mode = 1
+
+[node name="Object" type="TextureRect" parent="."]
+offset_left = 169.0
+offset_top = 80.0
+offset_right = 531.0
+offset_bottom = 436.0
+texture = ExtResource("2_lpkg1")
+expand_mode = 1
+
+[node name="SoundButton1" type="TextureButton" parent="."]
+offset_left = -77.0
+offset_top = 272.0
+offset_right = 435.0
+offset_bottom = 784.0
+scale = Vector2(0.25, 0.25)
+pivot_offset = Vector2(256, 256)
+texture_normal = ExtResource("3_n4611")
+stretch_mode = 5
+script = ExtResource("4_vle45")
+
+[node name="SoundButton2" type="TextureButton" parent="."]
+offset_left = 101.0
+offset_top = 272.0
+offset_right = 613.0
+offset_bottom = 784.0
+scale = Vector2(0.25, 0.25)
+pivot_offset = Vector2(256, 256)
+texture_normal = ExtResource("3_n4611")
+stretch_mode = 5
+script = ExtResource("4_vle45")
+sound = 2
+
+[node name="SoundButton3" type="TextureButton" parent="."]
+offset_left = 268.0
+offset_top = 272.0
+offset_right = 780.0
+offset_bottom = 784.0
+scale = Vector2(0.25, 0.25)
+pivot_offset = Vector2(256, 256)
+texture_normal = ExtResource("3_n4611")
+stretch_mode = 5
+script = ExtResource("4_vle45")
+sound = 3
+
+[node name="ConfirmButton" type="TextureButton" parent="."]
+offset_left = 92.0
+offset_top = 618.0
+offset_right = 608.0
+offset_bottom = 797.0
+scale = Vector2(0.8, 0.8)
+pivot_offset = Vector2(258, 89)
+texture_normal = ExtResource("6_1sa1m")
+stretch_mode = 5
+script = ExtResource("6_bevc7")
+
+[connection signal="mouse_entered" from="Background" to="SoundButton1" method="_on_background_mouse_entered"]
+[connection signal="mouse_exited" from="Background" to="SoundButton1" method="_on_background_mouse_exited"]
+[connection signal="mouse_entered" from="SoundButton1" to="SoundButton1" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SoundButton1" to="SoundButton1" method="_on_mouse_exited"]
+[connection signal="pressed" from="SoundButton1" to="." method="_on_sound_button_1_pressed"]
+[connection signal="mouse_entered" from="SoundButton2" to="SoundButton2" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SoundButton2" to="SoundButton2" method="_on_mouse_exited"]
+[connection signal="pressed" from="SoundButton2" to="." method="_on_sound_button_2_pressed"]
+[connection signal="mouse_entered" from="SoundButton3" to="SoundButton3" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="SoundButton3" to="SoundButton3" method="_on_mouse_exited"]
+[connection signal="pressed" from="SoundButton3" to="." method="_on_sound_button_3_pressed"]
+[connection signal="mouse_entered" from="ConfirmButton" to="ConfirmButton" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="ConfirmButton" to="ConfirmButton" method="_on_mouse_exited"]
+[connection signal="pressed" from="ConfirmButton" to="." method="_on_confirm_button_pressed"]

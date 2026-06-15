@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://rsgi238r5kkh"
+path="res://.godot/imported/Kröte_Filler.mp3-729ec90c8a6d11009b95eb05a8900796.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 11/Kröte_Filler.mp3"
+dest_files=["res://.godot/imported/Kröte_Filler.mp3-729ec90c8a6d11009b95eb05a8900796.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dlbu2b8aeji1"
+path="res://.godot/imported/Wildschwein_Filler.mp3-c015e34f79781b2a209669fb6fa52c6b.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 3/Wildschwein_Filler.mp3"
+dest_files=["res://.godot/imported/Wildschwein_Filler.mp3-c015e34f79781b2a209669fb6fa52c6b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

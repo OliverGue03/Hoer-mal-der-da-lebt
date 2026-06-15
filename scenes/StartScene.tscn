@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3 uid="uid://d1pv3vuq1mxiy"]
+
+[ext_resource type="Script" uid="uid://4bua4awar8sl" path="res://scripts/start_scene.gd" id="1_5j6bw"]
+[ext_resource type="Texture2D" uid="uid://dqogp3lsptb32" path="res://assets/MainWorldScene/StartScreen.jpeg" id="2_puug1"]
+[ext_resource type="Script" uid="uid://c16gw0c7kl6rt" path="res://scripts/play_button.gd" id="3_ounbo"]
+
+[node name="root" type="Node2D"]
+script = ExtResource("1_5j6bw")
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 700.0
+offset_bottom = 840.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("2_puug1")
+expand_mode = 1
+
+[node name="PlayButton" type="TextureButton" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 146.0
+offset_top = 338.0
+offset_right = 569.0
+offset_bottom = 503.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(76, 82)
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("3_ounbo")
+
+[connection signal="mouse_entered" from="PlayButton" to="PlayButton" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="PlayButton" to="PlayButton" method="_on_mouse_exited"]
+[connection signal="pressed" from="PlayButton" to="PlayButton" method="_on_pressed"]

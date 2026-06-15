@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://pcb8qmxpx7ml"
+path="res://.godot/imported/ErdmännchenCorrectSound.mp3-d9bf3586ac1ec34afd4c9e440d76abe4.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 7/ErdmännchenCorrectSound.mp3"
+dest_files=["res://.godot/imported/ErdmännchenCorrectSound.mp3-d9bf3586ac1ec34afd4c9e440d76abe4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

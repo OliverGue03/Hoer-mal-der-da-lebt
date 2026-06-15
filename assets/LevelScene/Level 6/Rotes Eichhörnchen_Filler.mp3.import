@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://5iyuk2aohow"
+path="res://.godot/imported/Rotes Eichhörnchen_Filler.mp3-14bbbc5affbacb719eca69a27bf10cfd.mp3str"
+
+[deps]
+
+source_file="res://assets/LevelScene/Level 6/Rotes Eichhörnchen_Filler.mp3"
+dest_files=["res://.godot/imported/Rotes Eichhörnchen_Filler.mp3-14bbbc5affbacb719eca69a27bf10cfd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
